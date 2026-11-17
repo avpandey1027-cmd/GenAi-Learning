@@ -21,7 +21,7 @@ model = "openai/gpt-oss-120b"
 app = FastAPI()
 
 BASE_DIR = Path(__file__).resolve().parent
-RESUME_PATH = Path(__file__).parent / "AbhinavPandey_Resume_19_sep_2026.pdf"
+RESUME_PATH = Path(__file__).parent / "Abhinav_Pandey_Resume_17_nov_2026.pdf"
 
 
 app.add_middleware(
@@ -228,7 +228,7 @@ def download_resume():
 
     return FileResponse(
         path=str(RESUME_PATH),
-        filename="Abhinav_Pandey_Resume.pdf",
+        filename="Abhinav_Pandey_Resume_17_nov_2026.pdf",
         media_type="application/pdf"
     )
 
